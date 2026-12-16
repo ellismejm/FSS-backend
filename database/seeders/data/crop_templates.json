@@ -1,0 +1,752 @@
+[
+  {
+    "id": "1",
+    "name": "IAS",
+    "schedule": [
+      {
+        "das": -14,
+        "activity": "Rotovation"
+      },
+      {
+        "das": -7,
+        "activity": "Harrowing"
+      },
+      {
+        "das": -2,
+        "activity": "Soaking"
+      },
+      {
+        "das": -1,
+        "activity": "Incubation"
+      },
+      {
+        "das": 0,
+        "activity": "Final leveling/Sowing"
+      },
+      {
+        "das": 4,
+        "activity": "Mollusicide application(treatment)"
+      },
+      {
+        "das": 9,
+        "activity": "Plant number monitoring"
+      },
+      {
+        "das": 12,
+        "activity": "Flashing, herbicide and mollusicide applicaition"
+      },
+      {
+        "das": 14,
+        "activity": "irrigation and fertilizer application"
+      },
+      {
+        "das": 21,
+        "activity": "Plant number and height monitoring"
+      },
+      {
+        "das": 28,
+        "activity": "Second fertilizer application"
+      },
+      {
+        "das": 40,
+        "activity": "Third fertilizer application"
+      },
+      {
+        "das": 117,
+        "activity": "Harvest"
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Disease resistance BLB",
+    "schedule": [
+      {
+        "das": -2,
+        "activity": "Sowing of rice entries with spreader rows, seed increase and check plants"
+      },
+      {
+        "das": 14,
+        "activity": "Harrowing"
+      },
+      {
+        "das": 17,
+        "activity": "Pulling"
+      },
+      {
+        "das": 18,
+        "activity": "Layouting"
+      },
+      {
+        "das": 19,
+        "activity": "Final leveling/Transplanting/Molluscicide"
+      },
+      {
+        "das": 20,
+        "activity": "Herbicide application"
+      },
+      {
+        "das": 24,
+        "activity": "Irrigation"
+      },
+      {
+        "das": 26,
+        "activity": "Replanting completed"
+      },
+      {
+        "das": 28,
+        "activity": "1st fertilizer application"
+      },
+      {
+        "das": 37,
+        "activity": "Last herbicide application"
+      },
+      {
+        "das": 47,
+        "activity": "2nd fertilizer application"
+      },
+      {
+        "das": 60,
+        "activity": "3rd fertilizer application"
+      },
+      {
+        "das": 62,
+        "activity": "Mass production of BLB suspension"
+      },
+      {
+        "das": 66,
+        "activity": "BLB inoculation @47DAT"
+      },
+      {
+        "das": 74,
+        "activity": "BLB monitoring"
+      },
+      {
+        "das": 80,
+        "activity": "BLB evaluation (14 DAI)"
+      },
+      {
+        "das": 87,
+        "activity": "BLB evaluation (21 DAI)"
+      },
+      {
+        "das": 118,
+        "activity": "Harvesting"
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Disease resistance ShB",
+    "schedule": [
+      {
+        "das": 0,
+        "activity": "Sowing of rice entries with spreader rows, seed increase and check plants"
+      },
+      {
+        "das": 14,
+        "activity": "Harrowing"
+      },
+      {
+        "das": 19,
+        "activity": "Pulling"
+      },
+      {
+        "das": 20,
+        "activity": "Layouting"
+      },
+      {
+        "das": 21,
+        "activity": "Final leveling/Transplanting"
+      },
+      {
+        "das": 22,
+        "activity": "Herbicide application"
+      },
+      {
+        "das": 26,
+        "activity": "Irrigation/Molluscicide"
+      },
+      {
+        "das": 28,
+        "activity": "Replanting completed"
+      },
+      {
+        "das": 30,
+        "activity": "1st fertilizer application"
+      },
+      {
+        "das": 39,
+        "activity": "Last herbicide application"
+      },
+      {
+        "das": 49,
+        "activity": "ShB inoculum preparation"
+      },
+      {
+        "das": 51,
+        "activity": "2nd fertilizer application"
+      },
+      {
+        "das": 55,
+        "activity": "ShB bagging and sterilization of substrate"
+      },
+      {
+        "das": 56,
+        "activity": "ShB mass production in substrate"
+      },
+      {
+        "das": 57,
+        "activity": "3rd fertilizer application"
+      },
+      {
+        "das": 71,
+        "activity": "Field inoculum"
+      },
+      {
+        "das": 85,
+        "activity": "ShB evaluation (14 DAI)"
+      },
+      {
+        "das": 119,
+        "activity": "Harvesting"
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "name": "NCT SB Screening",
+    "schedule": [
+      {
+        "das": 0,
+        "activity": "Dry seeding"
+      },
+      {
+        "das": 16,
+        "activity": "Harrowing"
+      },
+      {
+        "das": 21,
+        "activity": "Pulling/Final leveling/Layouting"
+      },
+      {
+        "das": 22,
+        "activity": "Transplanting/Molluscicide application"
+      },
+      {
+        "das": 23,
+        "activity": "Herbicide application"
+      },
+      {
+        "das": 27,
+        "activity": "Irrigation"
+      },
+      {
+        "das": 29,
+        "activity": "Replanting completed"
+      },
+      {
+        "das": 34,
+        "activity": "1st fertilizer application"
+      },
+      {
+        "das": 40,
+        "activity": "Last herbicide application"
+      },
+      {
+        "das": 47,
+        "activity": "For 24-D last application"
+      },
+      {
+        "das": 50,
+        "activity": "First evaluation (dead heart) mid tillering"
+      },
+      {
+        "das": 55,
+        "activity": "2nd fertlizer application"
+      },
+      {
+        "das": 69,
+        "activity": "3rd fertilizer application"
+      },
+      {
+        "das": 71,
+        "activity": "Second evaluation (dead heart)"
+      },
+      {
+        "das": 112,
+        "activity": "Third evaluation (whitehead count)"
+      },
+      {
+        "das": 116,
+        "activity": "Harvesting"
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "name": "SB insect resistance",
+    "schedule": [
+      {
+        "das": 0,
+        "activity": "Sowing of rice entries and seed increase"
+      },
+      {
+        "das": 7,
+        "activity": "Final leveling/Transplanting spreader row (before rice entries)"
+      },
+      {
+        "das": 19,
+        "activity": "Pulling"
+      },
+      {
+        "das": 20,
+        "activity": "Layouting"
+      },
+      {
+        "das": 21,
+        "activity": "Final leveling/Transplanting of rice entries/Molluscicide application"
+      },
+      {
+        "das": 22,
+        "activity": "Herbicide application"
+      },
+      {
+        "das": 26,
+        "activity": "Irrigation"
+      },
+      {
+        "das": 28,
+        "activity": "Replanting completed"
+      },
+      {
+        "das": 30,
+        "activity": "1st fertilizer application"
+      },
+      {
+        "das": 39,
+        "activity": "Last herbicide application"
+      },
+      {
+        "das": 46,
+        "activity": "Dead heart application (25 DAT)"
+      },
+      {
+        "das": 51,
+        "activity": "2nd fertilizer application"
+      },
+      {
+        "das": 66,
+        "activity": "3rd fertilizer application and deadheart evaluation (45 DAT)"
+      },
+      {
+        "das": 97,
+        "activity": "Whitehead evaluation"
+      },
+      {
+        "das": 111,
+        "activity": "Whitehaed evaluation (10 DBH)"
+      },
+      {
+        "das": 121,
+        "activity": "Harvesting"
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "name": "NCT Tungro (modified)",
+    "schedule": [
+      {
+        "das": -2,
+        "activity": "Soaking of seeds for spreader row"
+      },
+      {
+        "das": -1,
+        "activity": "Incubation"
+      },
+      {
+        "das": 0,
+        "activity": "Sowing of seeds for spreader row"
+      },
+      {
+        "das": 12,
+        "activity": "Soaking (seed increase and check plants)"
+      },
+      {
+        "das": 13,
+        "activity": "Incubation (seed increase and check plants)"
+      },
+      {
+        "das": 14,
+        "activity": "Sowing of rice entries (seed increase and check plants)/Harrowing"
+      },
+      {
+        "das": 21,
+        "activity": "Final leveling/Transplanting spreader row"
+      },
+      {
+        "das": 33,
+        "activity": "Pulling"
+      },
+      {
+        "das": 34,
+        "activity": "Layouting"
+      },
+      {
+        "das": 35,
+        "activity": "Final leveling/Transplanting entries/Molluscicide application"
+      },
+      {
+        "das": 36,
+        "activity": "Herbicide application"
+      },
+      {
+        "das": 40,
+        "activity": "Irrigation"
+      },
+      {
+        "das": 42,
+        "activity": "Replanting completed"
+      },
+      {
+        "das": 44,
+        "activity": "1st fertilizer application"
+      },
+      {
+        "das": 53,
+        "activity": "Last herbicide application"
+      },
+      {
+        "das": 60,
+        "activity": "for 2,4-D last application"
+      },
+      {
+        "das": 65,
+        "activity": "2nd fertlizer application"
+      },
+      {
+        "das": 80,
+        "activity": "3rd fertilizer application/Tungro evaluation (45 DAT)"
+      },
+      {
+        "das": 95,
+        "activity": "Tungro evaluation (60 DAT)"
+      },
+      {
+        "das": 131,
+        "activity": "Harvesting"
+      }
+    ]
+  },
+  {
+    "id": "7",
+    "name": "SBRPH Naro",
+    "schedule": [
+      {
+        "das": -14,
+        "activity": "Rotovation"
+      },
+      {
+        "das": -7,
+        "activity": "Harrowing"
+      },
+      {
+        "das": -2,
+        "activity": "Soaking"
+      },
+      {
+        "das": -1,
+        "activity": "Incubation/Final leveling"
+      },
+      {
+        "das": 0,
+        "activity": "Sowing micro plot/fencing"
+      },
+      {
+        "das": 10,
+        "activity": "Irrigation/Molluscicide and fertilizer application"
+      },
+      {
+        "das": 21,
+        "activity": "Replanting"
+      },
+      {
+        "das": 30,
+        "activity": "Second fertilizer application"
+      },
+      {
+        "das": 50,
+        "activity": "Third fertilizer application"
+      }
+    ]
+  },
+  {
+    "id": "8",
+    "name": "Block 5 JTN",
+    "schedule": [
+      {
+        "das": -2,
+        "activity": "Soaking"
+      },
+      {
+        "das": -1,
+        "activity": "Incubation"
+      },
+      {
+        "das": 0,
+        "activity": "Sowing"
+      },
+      {
+        "das": 6,
+        "activity": "1st harrowing"
+      },
+      {
+        "das": 13,
+        "activity": "2nd harrowing"
+      },
+      {
+        "das": 20,
+        "activity": "Final leveling"
+      },
+      {
+        "das": 21,
+        "activity": "Transplanting/Molluscicide application"
+      },
+      {
+        "das": 22,
+        "activity": "Herbicide application"
+      },
+      {
+        "das": 26,
+        "activity": "Irrigation"
+      },
+      {
+        "das": 28,
+        "activity": "Replanting completed"
+      },
+      {
+        "das": 30,
+        "activity": "1st fertilizer application"
+      },
+      {
+        "das": 39,
+        "activity": "Last herbicide application"
+      },
+      {
+        "das": 46,
+        "activity": "For 24-D last application"
+      },
+      {
+        "das": 51,
+        "activity": "2nd fertilizer application"
+      },
+      {
+        "das": 66,
+        "activity": "3rd fertilizer application"
+      }
+    ]
+  },
+  {
+    "id": "9",
+    "name": "BLB Fungicide",
+    "schedule": [
+      {
+        "das": -15,
+        "activity": "1st harrow"
+      },
+      {
+        "das": -8,
+        "activity": "2nd harrow"
+      },
+      {
+        "das": -2,
+        "activity": "Soaking"
+      },
+      {
+        "das": -1,
+        "activity": "Final harrow and leveling/Incubation"
+      },
+      {
+        "das": 0,
+        "activity": "Sowing"
+      },
+      {
+        "das": 2,
+        "activity": "Application of pre-emergence herbicide"
+      },
+      {
+        "das": 8,
+        "activity": "Irrigation/Molluscicide application"
+      },
+      {
+        "das": 9,
+        "activity": "Replanting"
+      },
+      {
+        "das": 10,
+        "activity": "Replanting"
+      },
+      {
+        "das": 12,
+        "activity": "Fertilizer application"
+      },
+      {
+        "das": 17,
+        "activity": "Application of post-emergence herbicide"
+      },
+      {
+        "das": 28,
+        "activity": "second fertilizer application"
+      },
+      {
+        "das": 40,
+        "activity": "Third fertilizer application/Gather data INC and SEV"
+      },
+      {
+        "das": 60,
+        "activity": "Gather data INC and SEV"
+      },
+      {
+        "das": 80,
+        "activity": "Gather data INC and SEV"
+      },
+      {
+        "das": 100,
+        "activity": "Gather data INC and SEV"
+      },
+      {
+        "das": 117,
+        "activity": "Harvest"
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "name": "Weed Competitive",
+    "schedule": [
+      {
+        "das": -15,
+        "activity": "1st harrow"
+      },
+      {
+        "das": -8,
+        "activity": "2nd harrow"
+      },
+      {
+        "das": -2,
+        "activity": "Soaking"
+      },
+      {
+        "das": -1,
+        "activity": "Final harrow and leveling/Incubation"
+      },
+      {
+        "das": 0,
+        "activity": "Sowing"
+      },
+      {
+        "das": 8,
+        "activity": "Irrigation/Molluscicide application"
+      },
+      {
+        "das": 9,
+        "activity": "Replanting"
+      },
+      {
+        "das": 10,
+        "activity": "Replanting/1st fertilizer application"
+      },
+      {
+        "das": 20,
+        "activity": "Irrigate and 2nd fertilizer application"
+      },
+      {
+        "das": 30,
+        "activity": "Irrigate and 3rd fertilizer application"
+      },
+      {
+        "das": 40,
+        "activity": "Irrigate and 4th fertilizer application"
+      },
+      {
+        "das": 60,
+        "activity": "Weed sampling"
+      },
+      {
+        "das": 117,
+        "activity": "Harvest"
+      }
+    ]
+  },
+  {
+    "id": "11",
+    "name": "Drone",
+    "schedule": [
+      {
+        "das": -15,
+        "activity": "1st harrow"
+      },
+      {
+        "das": -8,
+        "activity": "2nd harrow"
+      },
+      {
+        "das": -2,
+        "activity": "Soaking"
+      },
+      {
+        "das": -1,
+        "activity": "Final harrow and leveling/Incubation"
+      },
+      {
+        "das": 0,
+        "activity": "Sowing"
+      },
+      {
+        "das": 8,
+        "activity": "Irrigation/Molluscicide application"
+      },
+      {
+        "das": 9,
+        "activity": "Replanting"
+      },
+      {
+        "das": 10,
+        "activity": "Replanting"
+      },
+      {
+        "das": 15,
+        "activity": "Irrigate and 1st fertilizer application"
+      },
+      {
+        "das": 30,
+        "activity": "Irrigate and 2nd fertilizer application/Gather image data"
+      },
+      {
+        "das": 37,
+        "activity": "Gather image data"
+      },
+      {
+        "das": 44,
+        "activity": "Gather image data"
+      },
+      {
+        "das": 45,
+        "activity": "Irrigate and 3rd fertilizer application"
+      },
+      {
+        "das": 51,
+        "activity": "Gather image data"
+      },
+      {
+        "das": 58,
+        "activity": "Gather image data"
+      },
+      {
+        "das": 117,
+        "activity": "Harvest"
+      }
+    ]
+  }
+]
