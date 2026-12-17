@@ -302,20 +302,46 @@
             templateSelect.addEventListener('change', () => { rebuildFromTemplate(false); render(); });
             dateInput.addEventListener('change', () => {
                 const previousParts = lastEstablishmentDate.split('-').map(Number);
-                const previousBase = previousParts.length === 3 && previousParts.every(Boolean) ? new Date(previousParts[0], previousParts[1] - 1, previousParts[2]) : null;
+                const previousBase = previousParts.length === 3 && previousParts.every(Boolean)
+                    ? new Date(previousParts[0], previousParts[1] - 1, previousParts[2])
+                    : null;
                 const nextParts = dateInput.value.split('-').map(Number);
-                const nextBase = nextParts.length === 3 && nextParts.every(Boolean) ? new Date(nextParts[0], nextParts[1] - 1, nextParts[2]) : null;
-                const dayShift = previousBase && nextBase ? Math.round((nextBase - previousBase) / 86400000) : 0;
+                const nextBase = nextParts.length === 3 && nextParts.every(Boolean)
+                    ? new Date(nextParts[0], nextParts[1] - 1, nextParts[2])
+                    : null;
+                const dayShift = previousBase && nextBase
+                    ? Math.round((nextBase - previousBase) / 86400000)
+                    : 0;
+
                 activities = activities.map(item => {
                     let scheduled = item.scheduled_date || '';
-                    if (scheduled && dayShift !== 0) {
+
+                    if (!nextBase) {
+                        scheduled = '';
+                    } else if (!previousBase) {
+                        // First establishment date selection: populate every activity from its DAS.
+                        const activityDate = new Date(nextBase);
+                        activityDate.setDate(activityDate.getDate() + Number(item.das));
+                        scheduled = [
+                            activityDate.getFullYear(),
+                            String(activityDate.getMonth() + 1).padStart(2, '0'),
+                            String(activityDate.getDate()).padStart(2, '0')
+                        ].join('-');
+                    } else if (scheduled && dayShift !== 0) {
+                        // Keep any field-specific date adjustments when the base date changes.
                         const parts = scheduled.split('-').map(Number);
                         const shifted = new Date(parts[0], parts[1] - 1, parts[2]);
                         shifted.setDate(shifted.getDate() + dayShift);
-                        scheduled = [shifted.getFullYear(), String(shifted.getMonth() + 1).padStart(2, '0'), String(shifted.getDate()).padStart(2, '0')].join('-');
+                        scheduled = [
+                            shifted.getFullYear(),
+                            String(shifted.getMonth() + 1).padStart(2, '0'),
+                            String(shifted.getDate()).padStart(2, '0')
+                        ].join('-');
                     }
+
                     return { ...item, scheduled_date: scheduled };
                 });
+
                 lastEstablishmentDate = dateInput.value || '';
                 render();
             });
